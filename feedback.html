@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>意見箱 | ParkRoyale</title>
+  <meta name="description" content="御豪山莊 | Park Royale | 元朗 | Yuen Long" />
+  <meta name="keywords" content="御豪山莊, parkroyale, park royale, Park Royale, 御豪山莊會所, 御豪山莊管理處" />
+  <link rel="icon" href="assets/img/2016/12/estate-logo-150x150.gif" sizes="32x32" />
+  <link rel="icon" href="assets/img/2016/12/estate-logo.gif" sizes="192x192" />
+  <link rel="apple-touch-icon" href="assets/img/2016/12/estate-logo.gif" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Yanone+Kaffeesatz:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+  <main id="main-content">
+    <section class="page-section bg-sky">
+      <div class="container">
+        <div class="content-card">
+          <div class="page-title-center">
+            <h1 class="page-title">意見箱</h1>
+          </div>
+          <form id="feedback-form" class="pr-form" novalidate>
+            <div class="form-group">
+              <label for="fb-name">您的姓名: (必須填寫) <span class="req">*</span></label>
+              <input type="text" id="fb-name" name="name" class="form-control" required />
+            </div>
+            <div class="form-group">
+              <label for="fb-email">電郵地址 (必須填寫) <span class="req">*</span></label>
+              <input type="email" id="fb-email" name="email" class="form-control" required />
+            </div>
+            <div class="form-group">
+              <label for="fb-phone">聯絡電話 (必須填寫) <span class="req">*</span></label>
+              <input type="tel" id="fb-phone" name="phone" class="form-control" required />
+            </div>
+            <div class="form-group">
+              <label for="fb-category">建議項目:</label>
+              <select id="fb-category" name="category" class="form-control">
+                <option value="">- 選擇類型 -</option>
+                <option value="屋苑設施">屋苑設施</option>
+                <option value="屋苑活動">屋苑活動</option>
+                <option value="屋苑服務">屋苑服務</option>
+                <option value="其他建議">其他建議</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="fb-subject">主旨</label>
+              <input type="text" id="fb-subject" name="subject" class="form-control" />
+            </div>
+            <div class="form-group">
+              <label for="fb-message">建議內容 (必須填寫) <span class="req">*</span></label>
+              <textarea id="fb-message" name="message" class="form-control" required></textarea>
+            </div>
+            <button type="submit" class="btn-primary">提交意見 Submit</button>
+            <div id="feedback-alert" class="form-alert" role="alert"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="data/site-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>住客登入 | ParkRoyale</title>
+  <meta name="description" content="御豪山莊 | Park Royale | 元朗 | Yuen Long" />
+  <meta name="keywords" content="御豪山莊, parkroyale, park royale, Park Royale, 御豪山莊會所, 御豪山莊管理處" />
+  <link rel="icon" href="assets/img/2016/12/estate-logo-150x150.gif" sizes="32x32" />
+  <link rel="icon" href="assets/img/2016/12/estate-logo.gif" sizes="192x192" />
+  <link rel="apple-touch-icon" href="assets/img/2016/12/estate-logo.gif" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Yanone+Kaffeesatz:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+  <main id="main-content">
+    <section class="page-section bg-white-tex">
+      <div class="container">
+        <div class="login-card">
+          <h1>住戶登入</h1>
+          <p class="login-note">御豪山莊住戶專區登入介面（預留予 CMS 會員系統）</p>
+          <form id="login-form" novalidate>
+            <div class="form-group">
+              <label for="login-user">用戶名稱 / 單位編號</label>
+              <input type="text" id="login-user" name="username" class="form-control" placeholder="請輸入用戶名稱" required />
+            </div>
+            <div class="form-group">
+              <label for="login-pass">密碼</label>
+              <input type="password" id="login-pass" name="password" class="form-control" placeholder="請輸入密碼" required />
+            </div>
+            <div class="checkbox-row">
+              <label><input type="checkbox" name="remember" /> 記住我</label>
+              <a href="contact.html">忘記密碼？請聯絡管理處</a>
+            </div>
+            <button type="submit" class="btn-primary full-width-btn">登入</button>
+            <div id="login-alert" class="form-alert" role="alert"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="data/site-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
